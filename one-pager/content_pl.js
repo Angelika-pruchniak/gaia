@@ -5,8 +5,8 @@ module.exports = {
   location: "Lublin, Polska",
   summary:
     "Liderka produktu i marketingu z ponad 10-letnim doświadczeniem w IT, SaaS i AgTech. Manager ds. projektów strategicznych w Grupie Azoty S.A. " +
-    "i Liderka Obszaru Technologicznego GAia, cyfrowej platformy Grupy dla rolników. Prowadzi produkty od badania rynku i wymagań, przez wdrożenie, " +
-    "po adopcję. Na co dzień pracuje z agentową AI (Claude Code, MCP): zamienia strategię w analizy, modele i prezentacje dla Zarządu, " +
+    "i Liderka Obszaru Technologicznego cyfrowej platformy Grupy dla rolników. Prowadzi produkty od badania rynku i wymagań, przez wdrożenie, " +
+    "po adopcję. Na co dzień pracuje z agentową AI (Claude Code, MCP): zamienia strategię w analizy, modele i prezentacje gotowe do decyzji, " +
     "a własny biznes produktów cyfrowych prowadzi z zespołem agentów AI.",
   credentials: [
     { label: "Wykształcenie:", value: "Logistyka i marketing w mediach (lic.), Uniwersytet Warszawski" },
@@ -17,20 +17,23 @@ module.exports = {
   projectsHeading: "PROJEKTY I WDROŻONE ROZWIĄZANIA AI",
   projects: [
     {
-      title: "GAia: cyfrowa platforma dla rolników (Grupa Azoty S.A.)",
+      icon: "FaRocket",
+      title: "Produkty SaaS i AI wprowadzone na rynek",
       body:
-        "Liderka Obszaru Technologicznego platformy łączącej marketplace, usługi i społeczność rolników. Współtworzyła od podstaw wymagania " +
-        "funkcjonalne i pozafunkcjonalne (OPZ); nadzoruje architekturę, integracje API (ARiMR, KSeF, partnerzy), cyberbezpieczeństwo " +
-        "i dostawców w sprintach i przed pilotażem. Zdefiniowała zakres MVP, model zespołu i KPI; zrobiła benchmark platform AgTech.",
+        "Faktura Smart (Aruba, przez EPAM Systems): wejście na polski rynek mobilnej aplikacji do faktur, treści o KSeF i strategia " +
+        "marketingowa 2027. CosmoEYE (CMO): przemysłowy monitoring oparty na AI, nagrody Produkt Roku (AGH, Gazeta Finansowa). VeriCardia: " +
+        "telemedycyna z urządzeniami wearable, wdrożona w prywatnych szpitalach w New Jersey. eLeader: product manager SaaS do automatyzacji sprzedaży.",
     },
     {
-      title: "Wsparcie decyzji Zarządu przyspieszone przez AI",
+      icon: "FaChartLine",
+      title: "Analizy strategiczne i raportowanie wspierane przez AI",
       body:
-        "Claude jako analityk i studio graficzne na żądanie: analizy luk w strategii technologicznej z modelami w Excelu (formuły, źródła), " +
-        "mapy proces → SAP/WMS → jedna baza danych, edytowalne diagramy dla inwestorów w PowerPoincie, scenariusze dekarbonizacji " +
-        "(ETS/CBAM), modele planu sprzedaży i produkcji, warianty partnerstwa z testami GO/NO-GO, projekt umowy joint venture.",
+        "Claude jako analityk i studio graficzne na żądanie, które zamienia strategię w materiały gotowe do decyzji: analizy luk z modelami " +
+        "w Excelu (formuły, źródła), mapy procesów i architektury systemów (draw.io), edytowalne diagramy w PowerPoincie, " +
+        "modele scenariuszy i planowania oraz zwięzłe briefy dla kadry zarządzającej.",
     },
     {
+      icon: "FaRobot",
       title: "Wieloagentowy model operacyjny AI: Guliwera 4 (własna firma)",
       body:
         "Założyła guliwera4.pl, sklep WooCommerce z płatnymi narzędziami do strategii firmy (Kierunek Zysk). Prowadzi go z 15+ agentami " +
@@ -38,11 +41,12 @@ module.exports = {
         "brandbook, aplikacja do nauki, zeszyty PDF z polami do wypełnienia; agenci działają przez MCP w WordPressie, Drive, Canvie i Mailchimpie.",
     },
     {
-      title: "Produkty SaaS i AI wprowadzone na rynek",
+      icon: "FaSeedling",
+      title: "Cyfrowa platforma dla rolników (Grupa Azoty S.A.)",
       body:
-        "Faktura Smart (Aruba, przez EPAM Systems): wejście na polski rynek mobilnej aplikacji do faktur, treści o KSeF i strategia " +
-        "marketingowa 2027. CosmoEYE (CMO): przemysłowy monitoring oparty na AI, nagrody Produkt Roku (AGH, Gazeta Finansowa). VeriCardia: " +
-        "telemedycyna z urządzeniami wearable, wdrożona w prywatnych szpitalach w New Jersey. eLeader: product manager SaaS do automatyzacji sprzedaży.",
+        "Liderka Obszaru Technologicznego platformy łączącej marketplace, usługi i społeczność rolników. Współtworzyła od podstaw wymagania " +
+        "funkcjonalne i pozafunkcjonalne (OPZ); nadzoruje architekturę, integracje API (ARiMR, KSeF, partnerzy), cyberbezpieczeństwo " +
+        "i dostawców w sprintach i przed pilotażem. Zdefiniowała zakres MVP, model zespołu i KPI; zrobiła benchmark platform AgTech.",
     },
   ],
   toolsHeading: "TECHNOLOGIE I NARZĘDZIA",

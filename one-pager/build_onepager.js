@@ -71,13 +71,12 @@ async function icon(Comp) {
   s.addText(T.projectsHeading, {
     x: 0.5, y: 2.4, w: 7.5, h: 0.3, margin: 0, fontSize: 13, bold: true, color: NAVY, valign: "middle", isTextBox: true, objectName: "ProjectsHeading",
   });
-  const icons = [fa.FaSeedling, fa.FaChartLine, fa.FaRobot, fa.FaRocket];
   let y = 2.86;
   const STEP = 1.08;
   for (let i = 0; i < T.projects.length; i++) {
     const p = T.projects[i];
     s.addShape(pres.shapes.OVAL, { x: 0.5, y: y, w: 0.5, h: 0.5, fill: { color: ICON_BG }, line: { color: ICON_BG }, objectName: `ProjectIconBg${i + 1}` });
-    s.addImage({ data: await icon(icons[i]), x: 0.62, y: y + 0.12, w: 0.26, h: 0.26, altText: p.title, objectName: `ProjectIcon${i + 1}` });
+    s.addImage({ data: await icon(fa[p.icon]), x: 0.62, y: y + 0.12, w: 0.26, h: 0.26, altText: p.title, objectName: `ProjectIcon${i + 1}` });
     s.addText(p.title, {
       x: 1.15, y: y - 0.02, w: 6.9, h: 0.26, margin: 0, fontSize: 12, bold: true, color: NAVY, valign: "middle", isTextBox: true, objectName: `ProjectTitle${i + 1}`,
     });
