@@ -1,0 +1,114 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><style>
+:root{--ink:#191919;--ink2:#555;--ink3:#8a8a8a;--grid:#e4e4e4;--blue:#257de0;--navy:#0f3d73;--soft:#eaf2fc;--red:#c8302f}
+body{margin:0;background:#fff;font-family:Inter,sans-serif;color:var(--ink)}
+.fig{width:1200px;padding:48px 56px 36px;box-sizing:border-box;background:#fff;margin-bottom:40px}
+.kicker{font-size:15px;font-weight:700;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;margin-bottom:10px}
+h1{font-size:34px;line-height:1.2;margin:0 0 8px;font-weight:800}
+.sub{font-size:19px;color:var(--ink2);margin:0 0 28px}
+.src{font-size:14px;color:var(--ink3);margin-top:18px;border-top:1px solid var(--grid);padding-top:12px}
+svg text{font-family:Inter,sans-serif}
+.cards{display:flex;align-items:stretch;gap:0}
+.card{flex:1;border-radius:10px;padding:26px 24px;background:var(--soft)}
+.card .l{font-size:17px;color:var(--ink2);margin-bottom:10px}
+.card .v{font-size:44px;font-weight:800;line-height:1.05}
+.card .n{font-size:15px;color:var(--ink2);margin-top:10px}
+.card.hot{background:var(--navy);color:#fff}.card.hot .l,.card.hot .n{color:#d6e4f7}
+.arrow{width:56px;display:flex;align-items:center;justify-content:center;font-size:34px;color:var(--ink3)}
+.year{margin-top:22px;display:flex;align-items:center;gap:28px;border:2px solid var(--navy);border-radius:10px;padding:22px 28px}
+.year .big{font-size:56px;font-weight:800;color:var(--navy);white-space:nowrap}
+.year .t{font-size:19px;line-height:1.45}
+.alt{margin-top:16px;font-size:17px;color:var(--ink2)}
+</style></head><body>
+
+<!-- 1. Oś czasu -->
+<div class="fig" id="g1">
+<div class="kicker">KSeF krok po kroku</div>
+<h1>Kary przesunięte, obowiązek nie</h1>
+<p class="sub">Najmniejsze firmy wchodzą do KSeF 1 stycznia 2027 r. Sankcje mają ruszyć rok później.</p>
+<svg width="1088" height="300" viewBox="0 0 1088 300">
+ <line x1="60" y1="120" x2="855" y2="120" stroke="#0f3d73" stroke-width="4"/>
+ <line x1="855" y1="120" x2="1068" y2="120" stroke="#0f3d73" stroke-width="4" stroke-dasharray="10 8"/>
+ <!-- nodes x: 90, 333, 640, 950 -->
+ <g font-size="16" fill="#191919">
+  <circle cx="90" cy="120" r="12" fill="#257de0" stroke="#fff" stroke-width="3"/>
+  <text x="90" y="80" text-anchor="middle" font-size="22" font-weight="800">1 lutego 2026</text>
+  <text x="20" y="172" font-weight="700">Najwięksi podatnicy</text>
+  <text x="20" y="194" fill="#555">(sprzedaż pow. 200 mln zł)</text>
+  <text x="20" y="226" font-weight="700">Wszyscy z NIP</text>
+  <text x="20" y="248" fill="#555">odbierają faktury przez KSeF</text>
+
+  <circle cx="360" cy="120" r="12" fill="#257de0" stroke="#fff" stroke-width="3"/>
+  <text x="360" y="80" text-anchor="middle" font-size="22" font-weight="800">1 kwietnia 2026</text>
+  <text x="300" y="172" font-weight="700">Pozostali podatnicy</text>
+  <text x="300" y="194" fill="#555">wystawiają e-faktury</text>
+  <text x="300" y="226" fill="#555">poza firmami do 10 tys. zł</text>
+  <text x="300" y="248" fill="#555">fakturowanej sprzedaży mies.</text>
+
+  <rect x="555" y="40" width="300" height="230" rx="10" fill="#eaf2fc"/>
+  <circle cx="705" cy="120" r="16" fill="#0f3d73" stroke="#fff" stroke-width="3"/>
+  <text x="705" y="80" text-anchor="middle" font-size="22" font-weight="800" fill="#0f3d73">1 stycznia 2027</text>
+  <text x="575" y="172" font-weight="700">Najmniejsze firmy</text>
+  <text x="575" y="194" fill="#555">koniec zwolnienia do 10 tys. zł</text>
+  <text x="575" y="226" font-weight="700">Numer KSeF w przelewie</text>
+  <text x="575" y="248" fill="#555">między czynnymi podatnikami VAT</text>
+
+  <circle cx="985" cy="120" r="12" fill="#fff" stroke="#0f3d73" stroke-width="4"/>
+  <text x="985" y="80" text-anchor="middle" font-size="22" font-weight="800">1 stycznia 2028</text>
+  <text x="880" y="172" font-weight="700">Kary pieniężne</text>
+  <text x="880" y="194" fill="#555">do 100% VAT z faktury</text>
+  <text x="880" y="226" fill="#555">projekt rządu z 20.10.2026,</text>
+  <text x="880" y="248" fill="#555">wciąż w Sejmie</text>
+ </g>
+</svg>
+<div class="src">Linia przerywana: termin wynika z projektu ustawy, nie z obowiązującego przepisu. Źródło: ustawa o VAT, projekt nowelizacji przyjęty przez Radę Ministrów 20.10.2026 r.</div>
+</div>
+
+<!-- 2. Liczba faktur -->
+<div class="fig" id="g2">
+<div class="kicker">KSeF w liczbach</div>
+<h1>657 mln faktur w siedem miesięcy</h1>
+<p class="sub">Łączna liczba faktur wystawionych w KSeF od 1 lutego 2026 r., w mln</p>
+<svg width="1088" height="500" viewBox="0 0 1088 500">
+ <g stroke="#e4e4e4" stroke-width="1">
+  <line x1="80" x2="1060" y1="97.1" y2="97.1"/><line x1="80" x2="1060" y1="211.4" y2="211.4"/><line x1="80" x2="1060" y1="325.7" y2="325.7"/>
+ </g>
+ <line x1="80" x2="1060" y1="440" y2="440" stroke="#8a8a8a" stroke-width="1.5"/>
+ <g font-size="16" fill="#8a8a8a" text-anchor="end">
+  <text x="66" y="445">0</text><text x="66" y="331">200</text><text x="66" y="216">400</text><text x="66" y="102">600</text>
+ </g>
+ <g font-size="16" fill="#555" text-anchor="middle">
+  <text x="80" y="470" text-anchor="start">1 lut</text><text x="224" y="470">4 mar</text><text x="602" y="470">26 maj</text><text x="1040" y="470" text-anchor="end">2 wrz</text>
+ </g>
+ <path d="M80 440 L224 420 L602 274.5 L1040 64.3 L1040 440 Z" fill="#257de0" opacity=".10"/>
+ <polyline points="80,440 224,420 602,274.5 1040,64.3" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round"/>
+ <g fill="#257de0" stroke="#fff" stroke-width="3">
+  <circle cx="80" cy="440" r="7"/><circle cx="224" cy="420" r="7"/><circle cx="602" cy="274.5" r="7"/><circle cx="1040" cy="64.3" r="9"/>
+ </g>
+ <g fill="#191919">
+  <text x="224" y="398" text-anchor="middle" font-size="20" font-weight="700">ponad 35</text>
+  <text x="622" y="312" font-size="22" font-weight="800">289,6</text>
+  <text x="622" y="334" font-size="15" fill="#555">2,06 mln wystawców</text>
+  <text x="1018" y="36" text-anchor="end" font-size="26" font-weight="800">657,4</text>
+  <text x="1018" y="58" text-anchor="end" font-size="15" fill="#555">2,37 mln wystawców</text>
+ </g>
+</svg>
+<div class="src">Źródło: Ministerstwo Finansów (dane na 26.05 i 2.09.2026 r.); dane na początek marca za VATupdate. Punkty pomiaru połączone linią, bez danych dziennych.</div>
+</div>
+
+<!-- 3. Kara -->
+<div class="fig" id="g3">
+<div class="kicker">Ile może kosztować błąd</div>
+<h1>Jedna faktura poza KSeF to nawet 467 zł kary</h1>
+<p class="sub">Przykład: grafik wystawia firmom trzy faktury miesięcznie, każdą na 2500 zł brutto</p>
+<div class="cards">
+ <div class="card"><div class="l">Faktura</div><div class="v">2500 zł</div><div class="n">brutto, stawka VAT 23%</div></div>
+ <div class="arrow">→</div>
+ <div class="card"><div class="l">W tym VAT</div><div class="v">467,48 zł</div><div class="n">2500 × 23/123</div></div>
+ <div class="arrow">→</div>
+ <div class="card hot"><div class="l">Maksymalna kara</div><div class="v">467,48 zł</div><div class="n">100% kwoty VAT z faktury</div></div>
+</div>
+<div class="year"><div class="big">16 829 zł</div><div class="t"><b>Teoretyczne ryzyko w skali roku</b><br>3 faktury × 12 miesięcy = 36 faktur wystawionych poza systemem. To ponad dwa razy więcej niż miesięczny obrót z przykładu (7500 zł).</div></div>
+<div class="alt">Faktura bez VAT (np. od podatnika zwolnionego): kara do 18,7% wartości, czyli 467,50 zł przy 2500 zł.</div>
+<div class="src">Kary mają być stosowane od 1 stycznia 2028 r., zgodnie z projektem przyjętym przez Radę Ministrów 20.10.2026 r. Wyliczenia własne, maksymalne wysokości sankcji.</div>
+</div>
+</body></html>
