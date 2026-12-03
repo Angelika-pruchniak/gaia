@@ -1,39 +1,40 @@
-# GAia – logo portalu (styl Grupy Azoty)
+# GAia – logo portalu
 
-Logo portalu GAia (plan nawożenia → koszyk → zamówienie u autoryzowanego dystrybutora) jako marki Grupy Azoty.
-Podgląd całości: `GAia_logo_prezentacja.png`.
+Logo portalu GAia (plan nawożenia → koszyk → zamówienie u autoryzowanego dystrybutora).
+Projekt wyjściowy: „GAia Farmers Platform Logo.png” z Canvy (Google Drive), dopracowany i przerysowany jako wektor.
+Podgląd całości (przed / po, warianty): `GAia_logo_prezentacja.png`.
 
-## Idea
-**GA** w granacie Grupy Azoty, **ia** w piaskowym złocie: portal jest częścią Grupy, a „ia” to inteligencja,
-która podpowiada rolnikowi plan nawożenia. Logo zawsze z podpisem **GRUPA AZOTY**; bez gradientów i ozdobników.
+## Co zostało poprawione względem wersji z Canvy
+- Jeden granat (`#1B3A5B`) – łuki miały inny, ciemniejszy odcień (`#042260`) niż napis.
+- Jedna zieleń (`#3E9E50`) dla liści i „ia” – wcześniej jasna `#6ECA57` i ciemna `#3E8E5A`.
+- Liście z czubkami, symetryczne (wcześniej ucięte rogi).
+- Łodyga pełna, wrasta w nasadę liści (wcześniej półprzezroczysta, przecinała prawy liść).
+- Grubsze łuki, dopasowane do wagi liter.
+- Znak ma wysokość wielkich liter, większy odstęp od „G”, logo wyśrodkowane z polem ochronnym
+  (w PNG z Canvy logo było przesunięte w lewy dolny róg kwadratu 2000×2000).
+- Wektor SVG zamiast PNG.
 
 ## Pliki
 | Plik | Zastosowanie |
 |---|---|
-| `svg/gaia-logo-poziome-color.svg` | logo podstawowe: GAia │ GRUPA AZOTY, jasne tło |
+| `svg/gaia-logo-poziome-color.svg` | logo podstawowe, jasne tło |
 | `svg/gaia-logo-poziome-negative.svg` | na granatowym tle |
-| `svg/gaia-logo-pionowe-*.svg` | wersja zwarta: podpis GRUPA AZOTY pod złotą linią |
-| `svg/gaia-napis-*.svg` | sam napis GAia (tylko tam, gdzie obok jest już marka Grupy Azoty) |
+| `svg/gaia-logo-pionowe-*.svg` | znak nad napisem (social media, plakaty) |
+| `svg/gaia-napis-*.svg` | sam napis |
+| `svg/gaia-znak-*.svg` | sam znak (kiełek nad łukami) |
 | `*-mono-granat.svg` / `*-mono-white.svg` | jeden kolor: druk, grawer, pieczątki |
-| `svg/gaia-logo-etykieta.svg` | wariant alternatywny: granatowa etykieta ze złotą linią pola |
 | `svg/gaia-ikona-aplikacji.svg` + `png/gaia-ikona-aplikacji-*.png` | ikona aplikacji (1024, 512, 192, 180) |
-| `svg/gaia-favicon.svg`, `png/favicon.ico`, `png/gaia-favicon-32.png` | favicon |
+| `svg/gaia-favicon.svg`, `png/favicon.ico`, `png/gaia-favicon-32.png` | favicon (grubsze linie) |
 
-Pliki SVG są wektorowe, z przezroczystym tłem, tekst zamieniony na krzywe.
+Pliki SVG mają przezroczyste tło, tekst zamieniony na krzywe (nie trzeba instalować fontu).
 
 ## Kolory
 | Nazwa | HEX | Rola |
 |---|---|---|
-| Granat | `#23334D` | „GA”, podpis, tła, przyciski |
-| Piaskowe złoto | `#C2A174` | „ia”, linia podziału, akcenty |
-
-Wartości wg księgi znaku Grupy Azoty (dokument na gov.pl, odczytany z wyników wyszukiwania; księga podaje też
-czerwień RGB 192/40/46 – tu nieużywana). Do sprawdzenia z aktualną księgą znaku przed użyciem zewnętrznym.
+| Granat | `#1B3A5B` | „GA”, łuki, ciemne tło |
+| Zieleń | `#3E9E50` | liście, łodyga, „ia”, przyciski |
 
 ## Typografia
-Arimo Bold (darmowy odpowiednik Ariala, licencja Apache 2.0) – zgodnie z szablonem prezentacji Grupy Azoty (Arial).
-Do podmiany na krój firmowy z księgi znaku, jeśli jest inny.
+Inter Bold (licencja SIL OFL, Google Fonts) – najbliższy krojowi z projektu z Canvy.
 
-## Uwaga
-Podpis „GRUPA AZOTY” jest złożony krojem tekstowym, to nie jest oficjalny znak Grupy. Użycie marki Grupy Azoty
-w materiałach zewnętrznych wymaga zgody spółki i zgodności z jej księgą znaku.
+Wcześniejsze propozycje (gradient 2027, minimalistyczne drzewo, styl Grupy Azoty) są w historii gita.
